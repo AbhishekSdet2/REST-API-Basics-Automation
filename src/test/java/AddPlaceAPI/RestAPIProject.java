@@ -34,7 +34,7 @@ public class RestAPIProject {
 		System.out.println("id is " + place_id);
 
 		// update place api
-		String addressvalue="krishna mohan residency,hormavu";
+		String addressvalue="whitefield,Bangalore";
 		given().log().all().queryParam("key", "qaclick123").header("Content-Type", "application/json")
 				.body("{\n" + "  \"place_id\": \"" + place_id + "\",\n" + "  \"address\": \"" + addressvalue + "\",\n" 
 						+ "  \"key\": \"qaclick123\"\n" + "}")
